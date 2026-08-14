@@ -1,0 +1,6 @@
+{
+  "name": "CampusCare AI",
+  "description": "Intelligent College Complaint Management System with AI-powered auto-categorization, priority determination, and admin analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
